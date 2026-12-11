@@ -1,0 +1,75 @@
+{
+    "project_summary": {
+        "total_records": 50760,
+        "total_trips": 30,
+        "total_distance_km": 485.02,
+        "harsh_acceleration_events": 5,
+        "harsh_deceleration_events": 1
+    },
+    "driver_summary": {
+        "average_driver_score": 96.56,
+        "behaviour_categories": {
+            "Low Risk": 26,
+            "High Risk": 2,
+            "Moderate Risk": 2
+        }
+    },
+    "anomaly_summary": {
+        "total_anomalies": 3,
+        "anomalous_trips": [
+            "lugging_56",
+            "lugging_55",
+            "normal_10"
+        ]
+    },
+    "vehicle_health_summary": [
+        {
+            "fault": "maf_bias",
+            "total_records": 4200,
+            "flagged_records": 2676,
+            "average_coolant_temp": 83.3,
+            "average_maf": 9.1,
+            "average_stft": 2.39,
+            "average_ltft": 4.76,
+            "average_engine_load": 24.13,
+            "average_rpm": 1944.45,
+            "flagged_percentage": 63.71
+        },
+        {
+            "fault": "misfire",
+            "total_records": 2880,
+            "flagged_records": 1741,
+            "average_coolant_temp": 76.88,
+            "average_maf": 10.28,
+            "average_stft": 0.31,
+            "average_ltft": 2.79,
+            "average_engine_load": 25.33,
+            "average_rpm": 1940.41,
+            "flagged_percentage": 60.45
+        },
+        {
+            "fault": "slow_thermostat",
+            "total_records": 3900,
+            "flagged_records": 2475,
+            "average_coolant_temp": 65.64,
+            "average_maf": 9.32,
+            "average_stft": -0.07,
+            "average_ltft": 2.51,
+            "average_engine_load": 23.3,
+            "average_rpm": 1808.19,
+            "flagged_percentage": 63.46
+        },
+        {
+            "fault": "vacuum_leak",
+            "total_records": 3240,
+            "flagged_records": 2164,
+            "average_coolant_temp": 79.91,
+            "average_maf": 9.99,
+            "average_stft": 1.9,
+            "average_ltft": 3.76,
+            "average_engine_load": 23.66,
+            "average_rpm": 1947.18,
+            "flagged_percentage": 66.79
+        }
+    ]
+}
